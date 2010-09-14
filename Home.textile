@@ -11,7 +11,7 @@ h3. Piet
 
 bq. "Piet is a programming language in which programs look like abstract paintings." The language is named after Piet Mondrian, who pioneered the field of geometric abstract art. " - David Morgan-Mar. dmm@dangermouse.net (Piet Author)
 
-This is a sample Piet program, created by Thomas Schoch. It prints "Piet!", and is designed to like a painting of Piet Mondrian.
+This is a sample Piet program, created by Thomas Schoch. It prints "Piet!", and is designed to look like a painting of Piet Mondrian.
 
 h3. Reference
 
