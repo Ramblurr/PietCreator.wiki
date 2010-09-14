@@ -1,3 +1,5 @@
+h1. Piet Creator
+
 Piet Creator is a cross platform GUI IDE for the Piet esoteric programming language. It includes a graphical editor, embedded interpreter, and integrated debugger.
 
 The interpreter backend for Piet Creator is provided by npiet:npiet, a piet interpreter written in C by
