@@ -21,7 +21,7 @@ h3. Reference
 
 h3. Screenshots
 
-!http://binaryelysium.com/images/pietcreator3.png!
+!http://www.binaryelysium.com/images/pietcreator4.png!
 
 Piet Creator is licensed under the GPL v3, and is written in C++ with Qt.
 
