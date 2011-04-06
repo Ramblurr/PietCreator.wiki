@@ -18,6 +18,7 @@ h3. Reference
 * "Piet, the language specification":piet
 * "npiet, the c interpreter":npiet
 * "Sample programs":samples
+* "Blog post introducing Piet Creator":blogpost
 
 h3. Screenshots
 
@@ -28,3 +29,4 @@ Piet Creator is licensed under the GPL v3, and is written in C++ with Qt.
 [piet]http://www.dangermouse.net/esoteric/piet.html
 [npiet]http://www.bertnase.de/npiet/
 [sampples]http://www.dangermouse.net/esoteric/piet/samples.html
+[blogpost]http://binaryelysium.com/blog/2010/11/06/programming-as-modern-art.html
